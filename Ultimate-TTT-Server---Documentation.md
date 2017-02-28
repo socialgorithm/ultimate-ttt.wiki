@@ -33,7 +33,7 @@ The following code would play where the X is located:
 ------+-------+-------
 ```
 
-### `opponent x,y;x,y``
+### `opponent x,y;x,y`
 
 This indicates what the opponent has done, in the same format as moves requested from the player: `{big board.x},{big board.y};{small board.x},{small board.y}`.
 
