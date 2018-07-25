@@ -1,6 +1,5 @@
-## Online message format
-
-The player will receive messages on stdin, one per line. The messages are the following:
+## Online message protocol
+Description of the message protocol.
 
 ### `init`
 This means that the client should get ready for a new game. After this the server will either request a new move or send an opponent move (the server will always coordinate who begins each game, so the client should just wait until it's asked)
